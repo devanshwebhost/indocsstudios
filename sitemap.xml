@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://indocsstudios.vercel.app/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://indocsstudios.vercel.app/indocs-studios.jpeg</image:loc>
+      <image:title>Indocs Studios Official Logo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://indocsstudios.vercel.app/a%20silent%20story.jpeg</image:loc>
+      <image:title>A Silent Story Part 2 — Paper-Cut Animation</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://indocsstudios.vercel.app/eleven-eleven.jpeg</image:loc>
+      <image:title>11:11 The Cursed Time — Horror Web Series</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://indocsstudios.vercel.app/loked%20in%20you.jpeg</image:loc>
+      <image:title>Loked In You — Original Anime Film</image:title>
+    </image:image>
+  </url>
+</urlset>
